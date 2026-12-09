@@ -31,7 +31,6 @@ I'm an engineering student interested in software development, Python programmin
 
 ### 🎓 Education
 B.E. in Electronics and Communication Engineering
-
 SDM College of Engineering and Technology, Dharwad
 
 ### 📫 Connect with Me
