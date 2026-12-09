@@ -25,5 +25,6 @@ B.E. in Electronics and Communication Engineering
 SDM College of Engineering and Technology, Dharwad
 
 ### 📫 Connect with Me
-- LinkedIn: [My LinkedIn](linkedin.com/in/surabhi-vishwadnya)
+- 📧 Email: surabhivishwadnya@gmail.com
+- 💼 LinkedIn: [My LinkedIn](linkedin.com/in/surabhi-vishwadnya)
 
