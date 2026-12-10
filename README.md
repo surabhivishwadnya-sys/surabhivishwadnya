@@ -35,14 +35,14 @@ I'm an Electronics and Communication Engineering student passionate about softwa
 - Uses Linear Regression for year-wise crime trend prediction.
 - Visualizes illustrative crime hotspot distributions using Folium.
 - Uses Pandas, NumPy, Matplotlib, Scikit-learn, and GeoJSON.
-- **Project Type:** Academic Minor Project – Team Project
+- **Project Type:** Academic Project – Team Project
 
 **4. [Eye Blink Based Morse Code System](https://github.com/surabhivishwadnya-sys/Eye-Blink-Morse-Code-System)**
 
 - MATLAB-based communication system using eye-blink detection.
 - Converts eye-blink patterns into Morse code and decodes them into readable letters.
 - Includes audio output for decoded messages.
-- **Project Type:** Academic Project – Group Project
+- **Project Type:** Academic Project – Team Project
 
 **5. AI-Based Intelligent Anomaly Detection and Fault Diagnosis**
 
