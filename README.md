@@ -53,5 +53,5 @@ SDM College of Engineering and Technology, Dharwad
 ### 📫 Connect with Me
 
 - 📧 Email: [surabhivishwadnya@gmail.com](mailto:surabhivishwadnya@gmail.com)
-- 💼 LinkedIn: [Surabhi Vishwadnya]([https://www.linkedin.com/in/surabhi-vishwadnya/](https://www.linkedin.com/in/surabhi-vishwadnya-4b8408380))
+- 💼 LinkedIn: [Surabhi Vishwadnya](https://www.linkedin.com/in/surabhi-vishwadnya-4b8408380)
 - 🐙 GitHub: [surabhivishwadnya-sys](https://github.com/surabhivishwadnya-sys)
