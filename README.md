@@ -27,16 +27,23 @@ I'm an Electronics and Communication Engineering student passionate about softwa
 - Includes file filtering, sorting, and favorites management.
 - Developed with AI-assisted coding and debugging workflows.
 
-**3. AI-Based Intelligent Anomaly Detection and Fault Diagnosis**
+**3. [Crime Hotspot Evolution Prediction](https://github.com/surabhivishwadnya-sys/Crime-Hotspot-Evolution-Prediction)**
 
-- ECE project focused on detecting anomalies and diagnosing faults in embedded systems.
-- Uses simulated sensor data for analysis and fault identification.
+- Python-based project for analyzing historical cybercrime data and predicting future trends.
+- Uses Linear Regression for year-wise crime trend prediction.
+- Visualizes illustrative crime hotspot distributions using Folium.
+- Uses Pandas, NumPy, Matplotlib, Scikit-learn, and GeoJSON.
 
 **4. Eye Blink Based Morse Code System**
 
 - Communication system based on eye-blink detection.
 - Converts eye-blink patterns into Morse code for communication.
 
+**5. AI-Based Intelligent Anomaly Detection and Fault Diagnosis**
+
+- ECE project focused on detecting anomalies and diagnosing faults in embedded systems.
+- Uses simulated sensor data for analysis and fault identification.
+  
 ### 🎓 Education
 
 **B.E. in Electronics and Communication Engineering**
