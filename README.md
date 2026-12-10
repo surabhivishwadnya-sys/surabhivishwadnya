@@ -19,6 +19,7 @@ I'm an Electronics and Communication Engineering student passionate about softwa
 - Developed using Kotlin with assistance from Google AI Studio.
 - Integrated Google Sheets for academic data management.
 - Features include attendance, CIE marks, SGPA, CGPA, and timetable.
+- **Project Type:** Individual Project
 
 **2. [Recent Files Pro](https://github.com/surabhivishwadnya-sys/Recent-Files-Pro)**
 
@@ -26,6 +27,7 @@ I'm an Electronics and Communication Engineering student passionate about softwa
 - Helps users organize and access recently used files.
 - Includes file filtering, sorting, and favorites management.
 - Developed with AI-assisted coding and debugging workflows.
+- **Project Type:** Individual Project
 
 **3. [Crime Hotspot Evolution Prediction](https://github.com/surabhivishwadnya-sys/Crime-Hotspot-Evolution-Prediction)**
 
@@ -33,17 +35,20 @@ I'm an Electronics and Communication Engineering student passionate about softwa
 - Uses Linear Regression for year-wise crime trend prediction.
 - Visualizes illustrative crime hotspot distributions using Folium.
 - Uses Pandas, NumPy, Matplotlib, Scikit-learn, and GeoJSON.
+- **Project Type:** Academic Minor Project – Team Project
 
-**4. Eye Blink Based Morse Code System**
+**4. [Eye Blink Based Morse Code System](https://github.com/surabhivishwadnya-sys/Eye-Blink-Morse-Code-System)**
 
-- Communication system based on eye-blink detection.
-- Converts eye-blink patterns into Morse code for communication.
+- MATLAB-based communication system using eye-blink detection.
+- Converts eye-blink patterns into Morse code and decodes them into readable letters.
+- Includes audio output for decoded messages.
+- **Project Type:** Academic Project – Group Project
 
 **5. AI-Based Intelligent Anomaly Detection and Fault Diagnosis**
 
 - ECE project focused on detecting anomalies and diagnosing faults in embedded systems.
 - Uses simulated sensor data for analysis and fault identification.
-  
+
 ### 🎓 Education
 
 **B.E. in Electronics and Communication Engineering**
